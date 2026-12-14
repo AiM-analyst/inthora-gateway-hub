@@ -1,0 +1,334 @@
+{
+  "platform": [
+    "Platform",
+    "Governed self-service analytics for EU teams",
+    "Explore how Inthora gives finance, operations and commercial teams access to business answers under the query and workspace rules set by their organisation.",
+    [
+      [
+        "Apply common business definitions",
+        "Agree on metrics such as net revenue and inventory availability across teams. Inthora uses the schema and business glossary to interpret questions and show authorised reviewers which data was queried."
+      ],
+      [
+        "Keep answers useful",
+        "Save recurring questions to dashboards, refresh them on a schedule and export the output for review. Available delivery channels and controls vary by plan."
+      ],
+      [
+        "Govern the way questions run",
+        "Use read-only queries, workspace boundaries and personal data masking. The audit trail gives administrators a record of requests and queries."
+      ]
+    ],
+    [
+      "how-it-works",
+      "security",
+      "pricing"
+    ]
+  ],
+  "how-it-works": [
+    "How it works",
+    "How Inthora turns business questions into checked SQL",
+    "Follow a question from approved database and defined metrics through SQL validation, execution and review.",
+    [
+      [
+        "1. Connect and define",
+        "Choose an approved source and document definitions such as net sales and reporting period. For a cross-market question, agree on the source currency and conversion basis before comparing values."
+      ],
+      [
+        "2. Ask and validate",
+        "Inthora uses the relevant schema and glossary to draft a query. It checks the SQL and applies workspace access rules before the query runs."
+      ],
+      [
+        "3. Review the result",
+        "Inthora returns the answer as a summary with a chart or table. People with the appropriate access can inspect the query and trace, then ask a follow-up."
+      ]
+    ],
+    [
+      "how-governed-text-to-sql-works",
+      "integrations",
+      "security"
+    ]
+  ],
+  "integrations": [
+    "Integrations",
+    "Data, model and delivery integrations for Inthora EU",
+    "Review supported databases, AI model providers and collaboration tools alongside your organisation’s data access and vendor requirements.",
+    [
+      [
+        "Databases and files",
+        "Connect PostgreSQL, MySQL, Microsoft SQL Server, Oracle, Snowflake, BigQuery or ClickHouse. CSV and Excel collections can also be used as sources."
+      ],
+      [
+        "Models and deployment",
+        "Bring your own model credentials. Published options include OpenAI, Anthropic and Google, with local models available for supported self-hosted Enterprise deployments."
+      ],
+      [
+        "How teams receive answers",
+        "Inthora supports the web app and Slack, with additional channels such as Microsoft Teams and Google Chat on Business. Review channel and deployment requirements with Inthora."
+      ],
+      [
+        "Check where processing happens",
+        "Review data access, network requirements and model processing locations as part of evaluation. Consider your connected source, model provider and deployment option together."
+      ]
+    ],
+    [
+      "platform",
+      "mcp",
+      "pricing"
+    ]
+  ],
+  "mcp": [
+    "AI & MCP",
+    "Model Context Protocol for governed enterprise data",
+    "Connect compatible AI agents to approved data sources using Inthora’s scoped MCP tools, read-only query checks and audit logs.",
+    [
+      [
+        "A governed interface",
+        "Agents can discover allowed sources, look up schema, ask questions and run approved read-only SQL through the same checks used by the web app."
+      ],
+      [
+        "Identity and scope",
+        "Use scoped machine tokens for services or OAuth for supported user flows. Scope access by workspace and grant tools and sources according to the role."
+      ],
+      [
+        "Review agent activity",
+        "Review which tool, identity and workspace were involved in an agent request in the audit log. Test scope with one representative data source before adding additional workflows."
+      ]
+    ],
+    [
+      "security",
+      "integrations",
+      "contact"
+    ]
+  ],
+  "use-cases": [
+    "Use cases",
+    "Enterprise analytics use cases for EU teams",
+    "Explore sample questions for finance, commercial and operations teams working across countries, currencies or reporting calendars.",
+    [
+      [
+        "Finance and reporting",
+        "What changed in net sales across France, Germany and the Netherlands? Compare results on one reporting calendar and check how the finance team defined currency conversion before relying on a total."
+      ],
+      [
+        "Commercial teams",
+        "Which renewals fall due next quarter in each market? Compare account exposure using agreed definitions and check the underlying records before planning outreach."
+      ],
+      [
+        "Operations",
+        "Which distribution centres had the largest backlog this week? Compare like-for-like cut-off times and follow up by route, warehouse or supplier."
+      ]
+    ],
+    [
+      "industries",
+      "how-it-works",
+      "contact"
+    ]
+  ],
+  "security": [
+    "Security",
+    "AI analytics security for EU procurement teams",
+    "Review Inthora’s read-only SQL, data masking and audit controls. Ask about hosting, model processing and your supplier review.",
+    [
+      [
+        "Read-only query enforcement",
+        "Inthora validates generated SQL before execution. The guard permits approved read-only statements and blocks writes and schema changes."
+      ],
+      [
+        "Personal data and workspace access",
+        "Mask sensitive fields before they reach a model and limit people and services to the sources their workspace allows."
+      ],
+      [
+        "Deployment and supplier review",
+        "Team and Business use Inthora’s managed cloud. Enterprise can be self-hosted. Ask Inthora about hosting locations, model-provider processing, subprocessors, retention and contractual requirements for your intended configuration."
+      ]
+    ],
+    [
+      "mcp",
+      "faq",
+      "contact"
+    ]
+  ],
+  "industries": [
+    "Industries",
+    "Governed analytics across EU industries",
+    "See how European Union teams in financial services, retail, distribution and manufacturing can explore approved data and review query evidence.",
+    [
+      [
+        "Financial services",
+        "Compare spend, exceptions or performance across reporting periods. Keep visibility into who queried which approved data."
+      ],
+      [
+        "Retail and distribution",
+        "Compare fulfilment, inventory and margin across distribution sites. Define how to handle currency and reporting periods before combining results."
+      ],
+      [
+        "Manufacturing",
+        "Investigate the sources of delivery delays, quality deviations or production variance using data from approved systems."
+      ]
+    ],
+    [
+      "use-cases",
+      "security",
+      "contact"
+    ]
+  ],
+  "about": [
+    "About",
+    "Who builds Inthora?",
+    "Learn about EWall Solutions Pvt. Ltd., the company behind Inthora, and how EU teams can evaluate its enterprise analytics platform.",
+    [
+      [
+        "Why Inthora exists",
+        "Many everyday decisions rely on data a team already collects. Inthora gives employees a way to ask their own questions and gives data owners a record of how those questions were answered."
+      ],
+      [
+        "Evaluate it with your own question",
+        "Bring a reporting question and describe the markets and systems it spans. Inthora can show how a query is generated, checked and traced."
+      ]
+    ],
+    [
+      "platform",
+      "security",
+      "contact"
+    ]
+  ],
+  "resources": [
+    "Resources",
+    "Resources for evaluating AI analytics",
+    "Start with Inthora’s governed text-to-SQL guide and prepare your questions about data sources, access controls and audit records.",
+    [
+      [
+        "How governed text-to-SQL works",
+        "Follow a business question from glossary and schema discovery through SQL validation, execution and audit."
+      ],
+      [
+        "Prepare for an EU supplier review",
+        "List the sources you want to connect, who should see each source and where processing needs to occur. Gather requirements for personal data handling and audit access before evaluating a deployment."
+      ]
+    ],
+    [
+      "how-governed-text-to-sql-works",
+      "security",
+      "faq"
+    ]
+  ],
+  "how-governed-text-to-sql-works": [
+    "Text-to-SQL guide",
+    "Governed text-to-SQL from question to audit trail",
+    "Use a cross-market sales example to see how business definitions, SQL checks and a reviewable trace contribute to a governed answer.",
+    [
+      [
+        "Give the model business context",
+        "For ‘What were net sales by EU market last quarter?’, define net sales, the trading market, the period boundaries and the method used to express comparable totals in euros."
+      ],
+      [
+        "Check the proposed query",
+        "Treat generated SQL as a draft. Apply a read-only policy, scope it to approved data and enforce sensitive-field handling before results reach the model."
+      ],
+      [
+        "Show the evidence",
+        "The answer should make the reporting period and metric clear. An authorised reviewer should be able to see which data was used and inspect the SQL that produced the figures."
+      ],
+      [
+        "What to ask your vendor",
+        "Ask how model access is scoped, which statements are allowed, when masking is applied and where you can review the audit history."
+      ]
+    ],
+    [
+      "how-it-works",
+      "security",
+      "mcp"
+    ]
+  ],
+  "faq": [
+    "FAQ",
+    "Inthora EU product and procurement FAQ",
+    "Get answers about supported data sources, model charges, deployment and evaluating Inthora for your EU organisation.",
+    [
+      [
+        "What data sources can I connect?",
+        "Inthora supports common databases such as PostgreSQL and SQL Server, cloud warehouses including Snowflake and BigQuery, and CSV or Excel files."
+      ],
+      [
+        "Can Inthora write back to our database?",
+        "Inthora checks queries against its read-only policy and rejects writes and schema changes."
+      ],
+      [
+        "How is model usage billed?",
+        "You supply model credentials. Your model provider bills inference under its own terms."
+      ],
+      [
+        "Can we self-host Inthora?",
+        "Self-hosting is available on Enterprise. Team and Business use Inthora’s managed cloud."
+      ],
+      [
+        "How do we evaluate it?",
+        "Email Inthora to discuss a demo or trial. Include the question you want to try and the kind of data source you use."
+      ],
+      [
+        "Can I ask about hosting and model processing locations?",
+        "Yes. Share your requirements with Inthora so the team can review managed cloud, self-hosted Enterprise and model-provider options for your configuration."
+      ],
+      [
+        "What currency is used for the published plan prices?",
+        "The EU pricing page shows estimated EUR equivalents of the published USD rates. Include your billing country and preferred plan when asking about invoicing and applicable taxes."
+      ]
+    ],
+    [
+      "pricing",
+      "security",
+      "contact"
+    ]
+  ],
+  "pricing": [
+    "Pricing",
+    "Inthora pricing for EU organisations",
+    "Compare estimated EUR pricing for Inthora Team, Business and Enterprise, including monthly and annual plans for EU organisations.",
+    [
+      [
+        "Team",
+        "Managed cloud for a first analytics team. Two data sources and three workspaces, with web and Slack delivery, read-only governance, single sign-on and an audit trail."
+      ],
+      [
+        "Business",
+        "Managed cloud for broader adoption. Ten data sources and unlimited workspaces, with additional channels, an MCP server, stronger access controls and audit export."
+      ],
+      [
+        "Enterprise",
+        "Self-hosted deployment with unlimited data sources and multi-instance options. Discuss air-gapped deployment, support terms and procurement needs with Inthora. Ask about self-hosting and supplier review for your intended deployment."
+      ],
+      [
+        "How model costs work",
+        "All published plans allow unlimited askers and questions. You bring your own AI keys and pay your model provider directly for inference."
+      ]
+    ],
+    [
+      "contact",
+      "faq",
+      "security"
+    ]
+  ],
+  "contact": [
+    "Contact",
+    "Contact Inthora about an EU deployment",
+    "Discuss a demo, billing, a pilot or a technical review. Include your country and the billing or deployment requirements you need to confirm.",
+    [
+      [
+        "Product demo",
+        "Include your country, the question you want to answer and the type of source you would connect."
+      ],
+      [
+        "Pilot and pricing",
+        "Share your billing country, preferred plan and data source count. Ask about the billing terms that apply."
+      ],
+      [
+        "Security review",
+        "Describe hosting, data retention, model processing or audit requirements so Inthora can address the scope of your evaluation."
+      ]
+    ],
+    [
+      "faq",
+      "pricing",
+      "security"
+    ]
+  ]
+}

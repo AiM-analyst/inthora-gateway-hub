@@ -1,0 +1,40 @@
+<section class="chat-section" id="product" aria-labelledby="product-heading">
+  <div class="wrap section">
+    <div class="chat-heading">
+      <h2 id="product-heading">Chat with your data</h2>
+      <p>Ask a business question in plain English, then follow up to understand what changed. Review the answer and see how Inthora arrived at it.</p>
+    </div>
+    <div class="chat-grid">
+      <figure class="chat-photo" data-motion aria-hidden="true">
+        <div><img src="/assets/images/chat-workspace.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"></div>
+        <span class="chat-chip">{sparkle} Ask in plain English</span>
+      </figure>
+      <div class="conversation" data-motion>
+        <p class="chat-question">{chat_question}</p>
+        <div class="chat-answer">
+          <p class="chat-byline">{sparkle} Inthora</p>
+          <p>{chat_answer}</p>
+          <button class="chat-follow-up" type="button" aria-controls="follow-up" aria-expanded="false" hidden>Show the follow-up</button>
+        </div>
+        <div class="chat-thread" id="follow-up" hidden>
+          <p class="chat-question">{follow_up_question}</p>
+          <div class="chat-answer">
+            <p class="chat-byline">{sparkle} Inthora</p>
+            <p>{follow_up_answer}</p>
+          </div>
+        </div>
+        <p class="fine">Illustrative conversation using sample data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="audience-section" aria-labelledby="audience-heading">
+  <div class="wrap section">
+    <h2 id="audience-heading">What could your team ask?</h2>
+    <div class="audience-grid" data-motion>
+      <a href="{region}/use-cases/#finance-and-reporting"><h3>Finance and reporting</h3><p>Find what drove a change in margin.</p><span aria-hidden="true">→</span></a>
+      <a href="{region}/use-cases/#commercial-teams"><h3>Commercial teams</h3><p>See which accounts have renewals due.</p><span aria-hidden="true">→</span></a>
+      <a href="{region}/use-cases/#operations"><h3>Operations</h3><p>Find where orders are falling behind.</p><span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>

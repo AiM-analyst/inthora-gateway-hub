@@ -1,0 +1,41 @@
+<section class="subhead subhead-pricing">
+  <div class="wrap pricing-intro">
+    <div>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{home}">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Pricing</span></nav>
+      <h1>{heading}</h1>
+      <p class="lede">Choose a plan based on the data sources and controls your organisation needs. Every plan includes unlimited users and questions. You bring your own AI provider keys.</p>
+      <p class="pricing-note">Estimated {currency} equivalents of Inthora’s published prices, before applicable taxes. Converted using the <a href="{rate_source}">ECB rates from {rate_date}</a>. Inthora confirms the billing currency and final amount.</p>
+    </div>
+    <figure class="pricing-photo" data-motion aria-hidden="true">
+      <img src="/assets/images/pricing-facade.jpg" width="600" height="600" alt="" decoding="async">
+    </figure>
+  </div>
+</section>
+<section class="wrap pricing-plans" aria-labelledby="plans-heading" data-pricing>
+  <h2 class="sr" id="plans-heading">Compare Inthora plans</h2>
+  <div class="pricing-toolbar" hidden>
+    <fieldset class="billing-options">
+      <legend class="sr">Billing period</legend>
+      <label><input type="radio" name="billing" value="monthly" checked><span>Monthly</span></label>
+      <label><input type="radio" name="billing" value="annual"><span>Annual</span></label>
+    </fieldset>
+    <div class="analyst-input">
+      <label for="analyst-rate">Analyst cost per hour ({currency})</label>
+      <input id="analyst-rate" type="number" min="1" step="any" value="{analyst_default}" inputmode="decimal" aria-describedby="rate-help">
+      <small id="rate-help">Plan cost divided by your hourly rate.</small>
+    </div>
+  </div>
+  <div class="plan-grid" data-motion>{plans}</div>
+  <p class="fine">Inthora plans cover the platform. Your AI provider bills for model usage.</p>
+</section>
+<section class="pricing-included">
+  <div class="wrap section">
+    <h2>Governance in every plan</h2>
+    <p>Every plan includes read-only query checks, sensitive data masking, workspace isolation, an answer trace, audit records, and single sign-on.</p>
+    <a class="quiet" href="{security}">Explore security and trust →</a>
+  </div>
+</section>
+<section class="pricing-faq wrap section" aria-labelledby="billing-heading">
+  <h2 id="billing-heading">Billing questions</h2>
+  <div class="pricing-faq-grid">{faqs}</div>
+</section>

@@ -1,0 +1,69 @@
+{
+  "platform": ["Platform", "Enterprise AI analytics platform", "Give business teams a way to ask questions in plain English while keeping access, query execution and audit under your organisation’s control.", [
+    ["Ask and follow up", "Connect a data source and define the business terms your team uses. Ask a question in the web app, then follow up in the same conversation. Inthora returns an answer with supporting data and the reasoning trace for authorised users."],
+    ["Keep answers useful", "Save recurring questions to dashboards, refresh them on a schedule and export the output for review. Available delivery channels and controls vary by plan."],
+    ["Govern the way questions run", "Use read-only queries, workspace boundaries and personal data masking. The audit trail gives administrators a record of requests and queries."]],
+    ["how-it-works","security","pricing"]],
+  "how-it-works": ["How it works", "From a business question to a governed answer", "See what happens between a question in plain English and an answer drawn from your connected data.", [
+    ["1. Connect and define", "Connect an approved source and catalogue its schema. Add business definitions for terms such as net sales, active customer or reporting period."],
+    ["2. Ask and validate", "Inthora uses the relevant schema and glossary to draft a query. It checks the SQL and applies workspace access rules before the query runs."],
+    ["3. Review the result", "Inthora returns the answer as a summary with a chart or table. People with the appropriate access can inspect the query and trace, then ask a follow-up."]],
+    ["how-governed-text-to-sql-works","integrations","security"]],
+  "integrations": ["Integrations", "Connect your databases, models and work tools", "Use the data sources and model providers you already run, then bring governed answers into the channels your teams use.", [
+    ["Databases and files", "Connect PostgreSQL, MySQL, Microsoft SQL Server, Oracle, Snowflake, BigQuery or ClickHouse. CSV and Excel collections can also be used as sources."],
+    ["Models and deployment", "Bring your own model credentials. Published options include OpenAI, Anthropic and Google, with local models available for supported self-hosted Enterprise deployments."],
+    ["How teams receive answers", "Inthora supports the web app and Slack, with additional channels such as Microsoft Teams and Google Chat on Business. Review channel and deployment requirements with Inthora."]],
+    ["platform","mcp","pricing"]],
+  "mcp": ["AI & MCP", "Governed data access for AI agents", "Use Inthora’s Model Context Protocol server to give compatible AI clients scoped access to your data.", [
+    ["A governed interface", "Agents can discover allowed sources, look up schema, ask questions and run approved read-only SQL through the same checks used by the web app."],
+    ["Identity and scope", "Use scoped machine tokens for services or OAuth for supported user flows. Scope access by workspace and grant tools and sources according to the role."],
+    ["A shared audit trail", "External calls are recorded in the workspace audit log. Use the trace to review how a request was handled and which query ran."]],
+    ["security","integrations","contact"]],
+  "use-cases": ["Use cases", "Questions your teams can answer with Inthora", "Start with the decisions your team makes every week, and the data it already uses to make them.", [
+    ["Finance and reporting", "Which product lines explain the change in gross margin this quarter? Compare movement across the lines and inspect the underlying results before distributing the figures."],
+    ["Commercial teams", "Where is renewal revenue at risk? Look at upcoming renewals by segment, then review accounts with the biggest exposure."],
+    ["Operations", "Which depots have the most overdue orders this week? Follow up by route, site or supplier to narrow the list."]],
+    ["industries","how-it-works","contact"]],
+  "security": ["Security", "Security and governance for AI analytics", "See how Inthora controls the queries it runs, limits data exposure and records activity for review.", [
+    ["Read-only query enforcement", "Inthora validates generated SQL before execution. The guard permits approved read-only statements and blocks writes and schema changes."],
+    ["Personal data and workspace access", "Mask sensitive fields before they reach a model and limit people and services to the sources their workspace allows."],
+    ["Audit and deployment", "Review query activity in the audit trail. Team and Business run on managed cloud. Enterprise can be hosted in your own environment. Discuss hosting, data handling and procurement requirements in a security review."]],
+    ["mcp","faq","contact"]],
+  "industries": ["Industries", "AI analytics for data-sensitive industries", "Explore where governed self-service analytics can help teams answer routine questions and review the evidence behind them.", [
+    ["Financial services", "Compare spend, exceptions or performance across reporting periods. Keep visibility into who queried which approved data."],
+    ["Retail and distribution", "Track gross margin, stock and fulfilment across sites, and look for the drivers behind changes."],
+    ["Manufacturing", "Investigate the sources of delivery delays, quality deviations or production variance using data from approved systems."]],
+    ["use-cases","security","contact"]],
+  "about": ["About", "The company behind Inthora", "Inthora is the enterprise analytics product of EWall Solutions Pvt. Ltd. It helps business teams work with data while giving organisations control over how it’s queried.", [
+    ["Why Inthora exists", "Many everyday decisions rely on data a team already collects. Inthora gives employees a way to ask their own questions and gives data owners a record of how those questions were answered."],
+    ["Evaluate it with your own question", "Bring a reporting or operational question to a demo. Inthora can explain how the query is generated, checked and traced."]],
+    ["platform","security","contact"]],
+  "resources": ["Resources", "Inthora resources", "Read how governed text-to-SQL works and what to review when evaluating AI analytics for your organisation.", [
+    ["How governed text-to-SQL works", "Follow a business question from glossary and schema discovery through SQL validation, execution and audit."],
+    ["What to bring to a technical review", "List the sources you want to connect, which teams can see each source, and how your organisation handles sensitive columns and audit records."]],
+    ["how-governed-text-to-sql-works","security","faq"]],
+  "how-governed-text-to-sql-works": ["Text-to-SQL guide", "How governed text-to-SQL works", "Learn how a governed text-to-SQL system turns a question in plain English into a checked, auditable query.", [
+    ["Give the model business context", "For a question such as ‘What were net sales by channel last quarter?’, identify the relevant schema and define ‘net sales’, how channels are classified and when the quarter begins and ends."],
+    ["Check the proposed query", "Treat generated SQL as a draft. Apply a read-only policy, scope it to approved data and enforce sensitive-field handling before results reach the model."],
+    ["Show the evidence", "The answer should make the reporting period and metric clear. An authorised reviewer should be able to see which data was used and inspect the SQL that produced the figures."],
+    ["What to ask your vendor", "Ask how model access is scoped, which statements are allowed, when masking is applied and where you can review the audit history."]],
+    ["how-it-works","security","mcp"]],
+  "faq": ["FAQ", "Frequently asked questions about Inthora", "Find answers about supported data sources, bring-your-own AI keys, data access and deployment.", [
+    ["What data sources can I connect?", "Inthora supports common databases such as PostgreSQL and SQL Server, cloud warehouses including Snowflake and BigQuery, and CSV or Excel files."],
+    ["Can Inthora write back to our database?", "Inthora checks queries against its read-only policy and rejects writes and schema changes."],
+    ["How is model usage billed?", "You supply model credentials. Your model provider bills inference under its own terms."],
+    ["Can we self-host Inthora?", "Self-hosting is available on Enterprise. Team and Business use Inthora’s managed cloud."],
+    ["How do we evaluate it?", "Email Inthora to discuss a demo or trial. Include the question you want to try and the kind of data source you use."]],
+    ["pricing","security","contact"]],
+  "pricing": ["Pricing", "Inthora pricing for UK organisations", "Compare estimated GBP pricing for Inthora Team, Business and Enterprise, including monthly and annual plans for UK organisations.", [
+    ["Team", "Managed cloud for a first analytics team. Two data sources and three workspaces, with web and Slack delivery, read-only governance, single sign-on and an audit trail."],
+    ["Business", "Managed cloud for broader adoption. Ten data sources and unlimited workspaces, with additional channels, an MCP server, stronger access controls and audit export."],
+    ["Enterprise", "Self-hosted deployment with unlimited data sources and multi-instance options. Discuss air-gapped deployment, support terms and procurement needs with Inthora."],
+    ["How model costs work", "All published plans allow unlimited askers and questions. You bring your own AI keys and pay your model provider directly for inference."]],
+    ["contact","faq","security"]],
+  "contact": ["Contact", "Speak to Inthora about your UK requirements", "Tell us what your team needs to answer, which systems hold the data and what you need to review before a trial.", [
+    ["Product demo", "Bring one business question and the type of data source you would like to connect."],
+    ["Pilot and pricing", "Share the number of planned data sources, the teams that need access and any procurement timelines."],
+    ["Security review", "Include any questions about read-only access, data handling, audit or deployment."]],
+    ["faq","pricing","security"]]
+}

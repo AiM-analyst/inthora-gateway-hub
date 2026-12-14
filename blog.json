@@ -1,0 +1,118 @@
+{
+  "blog/text-to-sql-pilot-checklist": {
+    "uk": [
+      "Text-to-SQL pilot checklist",
+      "How to run a governed text-to-SQL pilot in the UK",
+      "A pilot checklist for UK teams evaluating AI analytics, read-only SQL and auditable business answers.",
+      [
+        [
+          "Use the same question in the demo and the pilot",
+          "Start with a question your finance or operations team already answers, such as “What were net sales by channel last quarter?” Record the expected result from a trusted report, the data source and the person responsible for the definition. Ask the system to display the reporting period, filters and proposed query so the reviewer can find the cause of a disagreement."
+        ],
+        [
+          "Use your actual UK reporting periods",
+          "Choose a period your finance team recognises, such as a closed month or an agreed trading quarter. Test the transition between British Summer Time and GMT if time-stamped records cluster around close of business. Ask the analyst to show where the period starts and ends and who approves changes to the metric."
+        ],
+        [
+          "Test access before asking people to use the results",
+          "Give two testers different approved permissions. Ask each to run the same question. Use a read-only account, attempt a blocked field, and check the audit evidence. Test an ambiguous question and record whether the assistant asks a useful clarifying question. A result can be numerically accurate for the wrong scope, which is why the expected filters matter."
+        ],
+        [
+          "Agree on acceptance criteria with the owners",
+          "Record expected values, exceptions and who can accept or reject the result. A pilot scorecard can include agreement with the source report, completion time, whether each denial was correct and whether reviewers can reproduce the answer. Keep the failed examples and rerun them when the configuration changes."
+        ]
+      ],
+      [
+        "how-governed-text-to-sql-works",
+        "security",
+        "contact"
+      ]
+    ],
+    "eu": [
+      "Text-to-SQL pilot checklist",
+      "How to run a governed text-to-SQL pilot across Europe",
+      "Evaluate read-only SQL, local metric definitions and audit evidence across European teams.",
+      [
+        [
+          "Use the same question in the demo and the pilot",
+          "Start with a question your finance or operations team already answers, such as “What were net sales by channel last quarter?” Record the expected result from a trusted report, the data source and the person responsible for the definition. Ask the system to display the reporting period, filters and proposed query so the reviewer can find the cause of a disagreement."
+        ],
+        [
+          "Compare markets before rolling up the result",
+          "Pick two markets where channel names, currencies or reporting cut-offs differ. Ask for each market total first and compare it with its regional report. Then ask for a combined figure. Verify how the system handles conversion dates and ambiguous sales categories before the result is shared across teams."
+        ],
+        [
+          "Test access before asking people to use the results",
+          "Give two testers different approved permissions. Ask each to run the same question. Use a read-only account, attempt a blocked field, and check the audit evidence. Test an ambiguous question and record whether the assistant asks a useful clarifying question. A result can be numerically accurate for the wrong scope, which is why the expected filters matter."
+        ],
+        [
+          "Agree on acceptance criteria with the owners",
+          "Record expected values, exceptions and who can accept or reject the result. A pilot scorecard can include agreement with the source report, completion time, whether each denial was correct and whether reviewers can reproduce the answer. Keep the failed examples and rerun them when the configuration changes."
+        ]
+      ],
+      [
+        "how-governed-text-to-sql-works",
+        "security",
+        "contact"
+      ]
+    ]
+  },
+  "blog/audit-ai-generated-sql": {
+    "uk": [
+      "Audit AI-generated SQL",
+      "How to audit AI-generated SQL in a UK team",
+      "Review generated SQL, verify data access and trace AI analytics answers back to your approved UK reports.",
+      [
+        [
+          "Keep the question, approved query and result together",
+          "An auditable answer connects the original question to the query that ran and the key filters applied. Take a sample answer from a report and try to reproduce it with the same authorised data view. Document why the filter was selected and whether the figure reflects a draft snapshot or a closed period."
+        ],
+        [
+          "Check the evidence your UK reporting team needs",
+          "For a weekly trading review, store the reporting date using an unambiguous format such as 2 March, along with the time zone and system of record. Agree who can view the detailed logs and who receives just the summary. Include one test where the question uses an informal team term that could mean two metrics."
+        ],
+        [
+          "Test what the audit trail says when a query is blocked",
+          "Use a test role to request a sensitive field it should not see. Check whether the system refuses the query or returns a masked result, and whether someone can identify the policy that applied. Avoid exposing the sensitive value in the reviewer’s export. Ask security for the expected behaviour before the test."
+        ],
+        [
+          "Review one answer from question to decision",
+          "Pick a decision that will be made from the answer, such as whether to adjust stock. Ask the owner to recreate the number, confirm the permitted sources and identify any filters that could change it. Write down the exception and its owner if the path cannot be reproduced."
+        ]
+      ],
+      [
+        "how-it-works",
+        "security",
+        "platform"
+      ]
+    ],
+    "eu": [
+      "Audit AI-generated SQL",
+      "How to audit AI-generated SQL across EU teams",
+      "Create repeatable audit evidence for cross-market analytics with masked fields, scoped access and traceable filters.",
+      [
+        [
+          "Keep the question, approved query and result together",
+          "An auditable answer connects the original question to the query that ran and the key filters applied. Take a sample answer from a report and try to reproduce it with the same authorised data view. Document why the filter was selected and whether the figure reflects a draft snapshot or a closed period."
+        ],
+        [
+          "Reproduce the result from two locations",
+          "Choose reviewers from two offices. Have each reproduce the same number for the same market and confirm what they can see for the other region. Capture the selected market, currency and time zone in the test record. If an answer is shared with another office, label the view and scope that produced it."
+        ],
+        [
+          "Test what the audit trail says when a query is blocked",
+          "Use a test role to request a sensitive field it should not see. Check whether the system refuses the query or returns a masked result, and whether someone can identify the policy that applied. Avoid exposing the sensitive value in the reviewer’s export. Ask security for the expected behaviour before the test."
+        ],
+        [
+          "Review one answer from question to decision",
+          "Pick a decision that will be made from the answer, such as whether to adjust stock. Ask the owner to recreate the number, confirm the permitted sources and identify any filters that could change it. Write down the exception and its owner if the path cannot be reproduced."
+        ]
+      ],
+      [
+        "how-it-works",
+        "security",
+        "platform"
+      ]
+    ]
+  }
+}

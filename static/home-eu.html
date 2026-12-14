@@ -1,0 +1,88 @@
+<section class="mast wrap">
+  <div class="hero-copy" data-motion>
+    <h1>Ask across markets.<br><em>Check the answer.</em></h1>
+    <p class="lede">Inthora helps teams across the European Union explore business data in plain English, with read-only queries and an audit trail.</p>
+    <div class="demo-links" aria-label="Inthora demo videos">
+      <p>Watch Inthora in action</p>
+      <a href="https://youtu.be/JL0zaNLFQl0" data-video-part="1"><span aria-hidden="true">▶</span> Part 1</a>
+      <a href="https://youtu.be/phrXJeBxwF4" data-video-part="2"><span aria-hidden="true">▶</span> Part 2</a>
+      <a href="https://youtu.be/_ua8-IP2eqg" data-video-part="3"><span aria-hidden="true">▶</span> Part 3</a>
+    </div>
+    <div class="actions"><a class="button" href="{region}/contact/">Request a demo <span aria-hidden="true">↗</span></a><a class="quiet" href="{region}/how-it-works/">See how it works <span aria-hidden="true">→</span></a></div>
+  </div>
+  <figure class="example" data-motion>
+    <div class="example-bar"><span>Business questions</span><span class="sample">Sample data</span></div>
+    <div class="example-switcher" role="group" aria-label="Sample business questions" hidden>
+      <button type="button" data-example-target="sales" aria-pressed="true">Net sales</button>
+      <button type="button" data-example-target="margin" aria-pressed="false">Gross margin</button>
+      <button type="button" data-example-target="retention" aria-pressed="false">Retention</button>
+    </div>
+    <div class="example-body" data-example="sales">
+      <p class="question">Which EU market had the highest net sales last quarter?</p>
+      <p class="answer-label">Governed answer</p>
+      <h2>Germany led at {symbol}420,000</h2>
+      <ul class="sales-chart" aria-label="Net sales comparison">
+        <li style="--share:100%"><span class="sale-value">{symbol}420k</span><span class="sale-column" aria-hidden="true"></span><span class="sale-label">Germany</span></li>
+        <li style="--share:76%"><span class="sale-value">{symbol}320k</span><span class="sale-column" aria-hidden="true"></span><span class="sale-label">France</span></li>
+        <li style="--share:50%"><span class="sale-value">{symbol}210k</span><span class="sale-column" aria-hidden="true"></span><span class="sale-label">Netherlands</span></li>
+      </ul>
+      <details class="trace"><summary>View example query trace</summary><p>Source: quarterly sales. Metric: net sales. Filter: last completed quarter. Grouped by market and ordered by net sales.</p></details>
+    </div>
+    <div class="example-body" data-example="margin" hidden>
+      <p class="question">What drove the decline in gross margin last quarter?</p>
+      <p class="answer-label">Governed answer</p>
+      <h2>Margin fell 2.1 percentage points</h2>
+      <p>Higher discounts accounted for most of the decline in this example.</p>
+      <details class="trace"><summary>View example query trace</summary><p>Compare total gross profit as a share of net sales across the two completed quarters.</p></details>
+    </div>
+    <div class="example-body" data-example="retention" hidden>
+      <p class="question">How did account renewals change over six months?</p>
+      <p class="answer-label">Governed answer</p>
+      <h2>82 of 100 eligible accounts renewed</h2>
+      <p>The latest month reached 82%, compared with 72% in the first month of this example.</p>
+      <figure class="retention-chart">
+        <svg viewBox="0 0 280 104" role="img" aria-label="Renewal rate by month from month one to six. 72%, 75%, 74%, 78%, 80% and 82%.">
+          <path class="chart-gridline" d="M8 10H272 M8 52H272 M8 94H272"/>
+          <path class="retention-area" d="M8 74L61 56L114 62L166 38L219 26L272 14V94H8Z"/>
+          <path class="retention-line" pathLength="1" d="M8 74L61 56L114 62L166 38L219 26L272 14"/>
+          <circle class="retention-end" cx="272" cy="14" r="4"/>
+        </svg>
+        <figcaption><span>Month 1 <strong>72%</strong></span><span>Month 6 <strong>82%</strong></span></figcaption>
+      </figure>
+      <details class="trace"><summary>View example query trace</summary><p>Group eligible accounts by month and divide renewed accounts by accounts due to renew.</p></details>
+    </div>
+    <p class="sr" role="status" data-example-status></p>
+    <figcaption>Illustrative answers from sample figures.</figcaption>
+  </figure>
+</section>
+{trust_band}
+{workflow}
+<section class="wrap section process"><div><h2>From question to answer</h2><p>Make reporting questions easier to answer across markets while keeping query and data access controls in place.</p><a class="quiet" href="{region}/platform/">Explore the platform →</a></div>
+<ol><li><strong>Connect your data</strong><p>Choose approved sources and define the dates, currency and metrics used across your teams.</p></li><li><strong>Ask in plain English</strong><p>Inthora drafts a query and checks it against its read-only policy before execution.</p></li><li><strong>Review the evidence</strong><p>Read the answer alongside a chart or table. Authorised users can inspect the SQL and audit trail.</p></li></ol></section>
+<section class="calc-block" id="queue-cost"><div class="wrap section calc"><div><h2>What does your reporting queue cost?</h2><p>Estimate the time and staff cost of ad hoc reporting using your own figures. This calculator runs in your browser.</p></div>
+<form id="calculator" data-currency="{currency}">
+  <div class="inputs">
+    <label for="requests"><span>Requests per week</span><output for="requests">40</output></label>
+    <input id="requests" type="range" min="0" max="200" step="1" value="40">
+    <label for="hours"><span>Hours per request</span><output for="hours">2.5</output></label>
+    <input id="hours" type="range" min="0" max="24" step="0.25" value="2.5">
+    <label for="rate"><span>Staff cost per hour ({symbol})</span><output for="rate">{symbol}65</output></label>
+    <input id="rate" type="range" min="0" max="300" step="1" value="65">
+    <label for="share"><span>Share suitable for self-service</span><output for="share">55%</output></label>
+    <input id="share" type="range" min="0" max="100" step="1" value="55">
+  </div>
+  <div class="calculator-results" aria-live="polite">
+    <div><strong id="estimate">{symbol}338,000</strong><span>Estimated staff cost per year</span></div>
+    <div><strong id="self-service">{symbol}185,900</strong><span>Cost of requests suitable for self-service</span></div>
+  </div>
+  <p class="fine">Requests × hours × hourly rate × 52 weeks. The self-service estimate uses the share you enter. Starting figures are examples.</p>
+</form></div></section>
+{chat}
+<dialog class="demo-dialog" aria-labelledby="demo-title">
+  <div class="dialog-heading">
+    <h2 id="demo-title">Watch Inthora in action</h2>
+    <button type="button" class="demo-close" aria-label="Close demo">×</button>
+  </div>
+  <div class="demo-player"></div>
+  <div class="dialog-footer"><a class="demo-fallback" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
+</dialog>
