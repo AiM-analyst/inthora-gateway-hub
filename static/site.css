@@ -679,3 +679,22 @@ html[data-motion="off"] .workflow-lane details { transform: none; }
   background: var(--sand);
 }
 .motion-toggle[aria-pressed="true"] span { background: var(--sage); color: var(--accent); }
+
+/* Hallmark review: P4 H5 E4 S5 R5 V5 */
+.mast.wrap { grid-template-columns: minmax(0, 1fr); min-height: auto; gap: clamp(1.75rem, 3.8vw, 3.5rem); padding-block: clamp(2.75rem, 6vw, 6rem) 2.4rem; }
+.mast .hero-copy { text-align: center; margin-inline: auto; width: min(100%, 55rem); }
+.mast h1 { max-width: 24ch; margin-inline: auto; }
+.mast h1 br { display: none; }
+.mast .lede { margin-inline: auto; }
+.mast .actions, .mast .demo-links { justify-content: center; }
+.mast .example { width: min(100%, 57rem); margin: 0 auto; padding: clamp(.85rem, 2.25vw, 1.7rem); border-radius: .85rem; }
+.mast .sales-chart { max-width: 38rem; }
+.subhead { border-bottom: 1px solid var(--border); }
+.subhead .wrap { padding-inline-start: clamp(0rem, 2vw, 1.55rem); border-inline-start: 3px solid var(--accent-line); }
+.footer .footer-region .region-selector { display: inline-flex; gap: .35rem; align-items: center; }
+.footer .region-selector a { padding: .25rem .55rem; min-height: 2rem; }
+.cms-article { width: min(100% - 2rem, 69ch); margin-inline: auto; padding-block: clamp(2rem, 6vw, 5rem); overflow-wrap: anywhere; }
+.cms-article h1 { margin-block: .45em .25em; }
+.cms-article h2, .cms-article h3, .cms-article p { margin-block: .75em; }
+.cms-article a { text-decoration: underline; }
+@media (max-width: 520px) { .subhead .wrap { padding-inline-start: .75rem; } }

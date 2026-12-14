@@ -8,6 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile
+from cms.prepare import prepare
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
@@ -60,7 +61,8 @@ def region_selector(slug, market, markets):
         selected = ' aria-current="true"' if region == market else ""
         destination = region.path("" if slug == "404" else slug)
         name = "United Kingdom" if region.label == "UK" else "European Union"
-        links.append(f'<a href="{destination}" aria-label="{name}"{selected}>{region.label}</a>')
+        href = f'{destination}?market={region.label.lower()}'
+        links.append(f'<a href="{href}" data-market-link="{region.label.lower()}" aria-label="{name}"{selected}>{region.label}</a>')
     return '<nav class="region-selector" aria-label="Website region">' + "".join(links) + "</nav>"
 
 
@@ -148,7 +150,7 @@ def layout(slug, title, description, content, market, markets, preview):
 <a class="skip" href="#main">Skip to main content</a>
 <header class="header"><div class="wrap">{brand}
 <nav class="main-nav" aria-label="Main navigation">{''.join(nav_link(item, slug, market) for item in NAV)}</nav>
-<div class="header-actions">{region_selector(slug, market, markets)}<a class="button nav-cta" href="{contact}">Request a demo <span aria-hidden="true">↗</span></a></div>
+<div class="header-actions"><a class="button nav-cta" href="{contact}">Request a demo <span aria-hidden="true">↗</span></a></div>
 </div></header>
 <main id="main">{content}</main>{cta}
 <footer class="footer"><div class="wrap"><div>{brand}<p>A product of EWall Solutions Pvt. Ltd.</p>
@@ -159,6 +161,7 @@ def layout(slug, title, description, content, market, markets, preview):
 <nav aria-label="Footer navigation">{footer_columns}</nav>
 </div><div class="wrap footer-base">
 <p>© 2026 EWall Solutions Pvt. Ltd.</p>
+<div class="footer-region">{region_selector(slug, market, markets)}</div>
 <button class="motion-toggle" type="button" aria-pressed="false" hidden>Animations <span aria-hidden="true" data-motion-state>Off</span></button>
 </div></footer>
 </body></html>
@@ -363,7 +366,7 @@ def build(preview, eu_origin):
         resources = pages["resources"]
         pages["resources"] = [*resources[:-1], [*resources[-1], "blog"]]
     markets = (
-        Market("UK", "", "en-GB", "GBP", "£", uk_origin,
+        Market("UK", "/uk", "en-GB", "GBP", "£", uk_origin,
                "Inthora helps UK teams ask questions in plain English and get answers from their data using read-only SQL, sensitive data masking and an audit trail.", uk_pages),
         Market("EU", "/eu", "en", "EUR", "€", eu_origin,
                "Explore Inthora’s governed AI analytics platform for EU teams, with read-only queries, an audit trail and deployment options for enterprise buyers.", eu_pages),
@@ -391,7 +394,8 @@ def build(preview, eu_origin):
             body = pricing_page(market, data[1]) if slug == "pricing" else render_page(slug, data, market)
             (page / "index.html").write_text(layout(slug, data[1], data[2], body, market, markets, preview))
 
-    missing = '<section class="wrap section"><h1>Page not found</h1><p class="lede"><a href="/">Return to Inthora UK</a> or <a href="/eu/">visit Inthora EU</a>.</p></section>'
+    (DIST / "index.html").write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>Inthora</title></head><body><main><h1>Inthora</h1><a href="/uk/">United Kingdom</a> · <a href="/eu/">European Union</a></main></body></html>', encoding="utf-8")
+    missing = '<section class="wrap section"><h1>Page not found</h1><p class="lede"><a href="/uk/">Return to Inthora UK</a> or <a href="/eu/">visit Inthora EU</a>.</p></section>'
     (DIST / "404.html").write_text(layout("404", "Page not found", "Choose the Inthora UK or EU site.", missing, markets[0], markets, preview))
 
     sitemaps = {}
@@ -406,10 +410,11 @@ def build(preview, eu_origin):
         for origin in sitemaps
     )
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\n{sitemap_refs}\n")
-    redirects = [f"/{slug}.html /{slug}/ 301" for slug in PAGES]
-    redirects += ["/in/pricing.html /pricing/ 301", "/in/pricing /pricing/ 301", "/in/pricing/ /pricing/ 301"]
+    redirects = [f"/{slug}.html /uk/{slug}/ 301" for slug in PAGES]
+    redirects += [f"/in/pricing{suffix} /uk/pricing/ 301" for suffix in ('.html', '', '/')]
     (DIST / "_redirects").write_text("\n".join(redirects) + "\n")
     (DIST / "_headers").write_text("/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
+    prepare(DIST, "Inthora", "blog", "export default {fetch(request, env) {return editorialFetch(request, env, () => env.ASSETS.fetch(request), true);}};")
 
 
 if __name__ == "__main__":
