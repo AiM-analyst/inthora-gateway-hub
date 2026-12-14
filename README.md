@@ -1,5 +1,7 @@
 # Inthora Gateway Hub
 
+[Abdullah IyandaOlohun Musa](https://github.com/AiM-analyst) contributed to the UK and EU website frontend, localisation and SEO. Inthora’s brand and original materials belong to their respective owners.
+
 Static marketing site with UK pages at the root and EU pages under `/eu/`. Python 3 builds the site from `pages.json`, `pages-eu.json`, `build.py` and `static/` with no third-party dependencies.
 
 ```sh
